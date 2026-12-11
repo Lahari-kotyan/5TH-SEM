@@ -1,0 +1,59 @@
+Analyse the steps involved in Excel data processing using UiPath and identify
+how different UiPath activities contribute to efficient data extraction,
+manipulation, and organization.
+
+
+Analyse a UiPath workflow that monitors and organizes files in a folder,
+processes student data from an Excel sheet, and classifies each student as Pass
+or Fail based on their marks. Examine the activities used at each stage and
+justify their roles in the workflow.
+
+Apply the Read PDF Text and Read PDF with OCR activities in UiPath to
+extract text from suitable PDF documents. Demonstrate when to use each
+activity and compare Tesseract OCR with UiPath OCR based on their
+applications and features. 	
+
+Analyse a UiPath workflow that monitors a specified folder and organizes files
+into appropriate subfolders based on their file types. Examine the use of
+relevant file and folder activities and justify their roles in the workflow
+
+Apply OCR in an Intelligent Personal Assistant (IPA) system and classify
+enterprise data as structured or unstructured with suitable examples.
+
+Apply UiPath Excel and Database activities to process structured enterprise
+data. Demonstrate how structured data can be read, organized, and processed
+using these activities with a suitable example
+
+Analyze a UiPath workflow that iterates through all rows of a Data Table and
+determines the total number of rows. Explain how the iteration process and
+row-counting mechanism work, with a suitable example.
+
+Apply Native PDF Extraction and OCR-based text extraction in UiPath to
+extract text from suitable PDF documents. Demonstrate their working
+principles, accuracy, and appropriate applications with suitable examples
+
+Apply OCR techniques in an Intelligent Personal Assistant (IPA) system to
+extract useful information from documents. Classify enterprise data as
+Structured or Unstructured and illustrate each type with suitable examples.
+
+
+Analyse the Data scraping process by examining its steps, tools, and application
+with a suitable example 
+
+Apply Tesseract OCR to extract text from a given image and demonstrate the
+steps involved in its working process. Illustrate its key features and limitations
+with a suitable example
+
+Analyze a UiPath Data Table by distinguishing rows and columns and compare
+any three File and Folder activities
+
+Analyze the role of the Create Folder activity in UiPath with a suitable
+workflow example. Compare the Move File and Copy File activities based on
+their purpose, effect on the source file, and appropriate use cases.
+
+Apply Native PDF Extraction in UiPath to extract text from a digitally created
+PDF and demonstrate the extraction process with a suitable example.
+
+Apply the UiPath Document Understanding (AI Bridge) architecture to process
+unstructured enterprise documents and demonstrate how its components work
+together with a suitable example.
