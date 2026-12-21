@@ -1,12 +1,5 @@
 # 📚 Automata Theory and Computability (ATC) – Previous Year Questions
 
-**Subject Code:** 21CS53  
-**Course:** Fifth Semester B.E.  
-**College:** Sahyadri College of Engineering & Management, Mangaluru  
-**Source:** Previous Year Question Papers (2024–2026)
-
----
-
 ## 📌 About This Repository
 
 This repository contains a consolidated collection of Automata Theory and Computability (ATC) previous year examination questions.
